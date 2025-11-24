@@ -1,0 +1,33 @@
+body {background-color: mistyrose;color:crimson;font-family: didot, fantasy;margin: 20px;}
+h1 {text-align: center; margin-top: 60px;font-size: 48px;}
+p {margin-right: 60px; font-size: 21px;}
+footer {display: block; align-items: center;}
+.box footer {
+    text-align: center; 
+    padding: 12px;
+    border-width: 10px;
+    border-style: solid;
+    border-color: crimson;
+    border-radius: 25px;
+}
+h4 {
+    font-size: larger;
+    margin-bottom: 10px;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* contact box for footer/contact link */
+.contact-box {
+    width: 220px;
+    border: 2px solid crimson;
+    padding: 10px;
+    text-align: center;
+    margin: 18px auto;
+    border-radius: 8px;
+    background: #fff7f8;
+    
+}
